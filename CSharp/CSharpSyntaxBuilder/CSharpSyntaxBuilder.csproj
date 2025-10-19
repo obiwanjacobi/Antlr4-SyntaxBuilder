@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <Target Name="PreBuild" BeforeTargets="PreBuildEvent">
+    <!--<Exec Command="$(SolutionDir)gen.cmd &quot;https://raw.githubusercontent.com/dotnet/roslyn/main/src/Compilers/CSharp/Portable/Generated/CSharp.Generated.g4&quot; &quot;$(ProjectDir)CSharpSyntaxBuilder.cs&quot;" />-->
+  </Target>
+
+</Project>

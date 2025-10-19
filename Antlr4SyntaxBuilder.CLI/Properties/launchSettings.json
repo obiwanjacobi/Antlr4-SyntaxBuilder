@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Antlr4SyntaxBuilder.CLI": {
+      "commandName": "Project",
+      "commandLineArgs": "--grammar \"https://raw.githubusercontent.com/dotnet/roslyn/main/src/Compilers/CSharp/Portable/Generated/CSharp.Generated.g4\" --file-path \"..\\Test\\CSharpSyntaxBuilder.cs\""
+    }
+  }
+}

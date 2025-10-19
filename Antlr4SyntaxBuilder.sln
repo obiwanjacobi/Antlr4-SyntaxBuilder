@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31129.286
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Antlr4SyntaxBuilder", "Antlr4SyntaxBuilder\Antlr4SyntaxBuilder.csproj", "{7BC6906C-2F1F-48BA-879D-0E87C6722407}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Antlr4SyntaxBuilder.Tests", "Antlr4SyntaxBuilder.Tests\Antlr4SyntaxBuilder.Tests.csproj", "{AB158132-8D3C-457A-8FEB-D52FE50405F6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{B3B95738-33AB-42D5-A146-BD3E1B39B438}"
+	ProjectSection(SolutionItems) = preProject
+		gen.cmd = gen.cmd
+		readme.md = readme.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Antlr4SyntaxBuilder.CLI", "Antlr4SyntaxBuilder.CLI\Antlr4SyntaxBuilder.CLI.csproj", "{F7D724D2-29B4-4967-81DA-F3C4135BD000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpSyntaxBuilder", "CSharp\CSharpSyntaxBuilder\CSharpSyntaxBuilder.csproj", "{83BE7DA8-D8BA-49B6-87E7-0A53CDA603AD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CSharp", "CSharp", "{19942FD1-99AF-48C1-824B-019D0B93232D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7BC6906C-2F1F-48BA-879D-0E87C6722407}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BC6906C-2F1F-48BA-879D-0E87C6722407}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BC6906C-2F1F-48BA-879D-0E87C6722407}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BC6906C-2F1F-48BA-879D-0E87C6722407}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB158132-8D3C-457A-8FEB-D52FE50405F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB158132-8D3C-457A-8FEB-D52FE50405F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB158132-8D3C-457A-8FEB-D52FE50405F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB158132-8D3C-457A-8FEB-D52FE50405F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7D724D2-29B4-4967-81DA-F3C4135BD000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7D724D2-29B4-4967-81DA-F3C4135BD000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7D724D2-29B4-4967-81DA-F3C4135BD000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7D724D2-29B4-4967-81DA-F3C4135BD000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83BE7DA8-D8BA-49B6-87E7-0A53CDA603AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83BE7DA8-D8BA-49B6-87E7-0A53CDA603AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83BE7DA8-D8BA-49B6-87E7-0A53CDA603AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83BE7DA8-D8BA-49B6-87E7-0A53CDA603AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{83BE7DA8-D8BA-49B6-87E7-0A53CDA603AD} = {19942FD1-99AF-48C1-824B-019D0B93232D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D8A2AF96-4CF4-42F3-82DB-F69169BF9F10}
+	EndGlobalSection
+EndGlobal
